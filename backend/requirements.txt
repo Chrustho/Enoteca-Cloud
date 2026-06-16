@@ -1,0 +1,18 @@
+# Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+
+# Google Cloud
+google-cloud-firestore==2.20.0
+google-cloud-vision==3.10.0
+google-genai==0.8.0
+
+# Utilità
+rapidfuzz==3.11.0
+numpy==2.2.1
+pandas==2.2.3
+scikit-learn==1.6.0
+httpx==0.28.1
